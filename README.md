@@ -179,3 +179,4 @@ python -m pytest -q
 - **Plain, readable code**: small functions, clear names and short comments that say why.
 
 ## AI usage
+- I have personally used claude AI for dataset preparation and any doubts regarding any concepts or code related part I have asked , but final output is purely based on my decisions and actions.
