@@ -179,4 +179,8 @@ python -m pytest -q
 - **Plain, readable code**: small functions, clear names and short comments that say why.
 
 ## AI usage
-- I have personally used claude AI for dataset preparation and any doubts regarding any concepts or code related part I have asked , but final output is purely based on my decisions and actions.
+- **I have personally used Claude Code** :
+- For dataset preparation and any doubts regarding any concepts or code related part I have asked , but final output is purely based on my decisions and actions.
+- designing the project architecture (File Structure)
+- next is leveraged AI to build and improve the frontend UI, while personally verifying user experience, symptom validation, chip interactions, API error handling, responsiveness, and accessibility.
+- Use AI to identify bugs and suggest test cases, while personally executing tests, verifying outputs, fixing issues, and retesting the application.
