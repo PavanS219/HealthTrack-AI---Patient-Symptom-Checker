@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HealthTrack AI - Symptom Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#/check">HealthTrack <span>AI</span></a>
+      <nav>
+        <a href="#/check" data-nav="check">Check symptoms</a>
+        <a href="#/saved" data-nav="saved">Saved results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="notice">This tool gives general information only. It is not a medical diagnosis. Please talk to a healthcare provider.</p>
+
+    <section id="view-check" hidden>
+      <h1>What symptoms do you have?</h1>
+      <form id="symptom-form" novalidate>
+        <label for="symptom-input">Add a symptom</label>
+        <div class="row">
+          <input id="symptom-input" type="text" list="symptom-list" autocomplete="off" placeholder="For example: fever">
+          <datalist id="symptom-list"></datalist>
+          <button type="button" id="add-btn" class="secondary">Add</button>
+        </div>
+        <p class="hint">Press Enter or comma to add. You can paste several, separated by commas.</p>
+
+        <h2>Your symptoms</h2>
+        <ul id="chips" class="chips" aria-live="polite"></ul>
+        <p id="chips-empty" class="hint">None added yet.</p>
+
+        <h2>Common symptoms</h2>
+        <div id="common" class="chips"></div>
+
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <button type="submit" id="submit-btn">Check conditions</button>
+      </form>
+    </section>
+
+    <section id="view-results" hidden>
+      <h1>Possible conditions</h1>
+      <p id="matched" class="hint"></p>
+      <p id="unrecognized" class="hint" hidden></p>
+      <ol id="predictions" class="predictions"></ol>
+      <p id="save-status" class="hint" role="status"></p>
+      <p id="results-error" class="error" role="alert" hidden></p>
+      <div class="row">
+        <button type="button" id="save-btn">Save result</button>
+        <a class="button secondary" href="#/check">Check again</a>
+      </div>
+    </section>
+
+    <section id="view-saved" hidden>
+      <h1>Saved results</h1>
+      <p id="saved-empty" class="hint" hidden>Nothing saved yet.</p>
+      <p id="saved-error" class="error" role="alert" hidden></p>
+      <ul id="saved-list" class="saved"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
