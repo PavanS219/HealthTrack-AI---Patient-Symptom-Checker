@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.env
+backend/data/healthtrack.db
+# big public datasets are not uploaded (see README)
+backend/data/big/
+backend/data/kaggle/
+backend/models/big_*
+backend/models/own_*
