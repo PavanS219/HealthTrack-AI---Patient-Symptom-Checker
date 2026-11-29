@@ -1,0 +1,30 @@
+{
+  "selected_model": "LogisticRegression",
+  "rows": 6000,
+  "symptoms": 35,
+  "conditions": 12,
+  "test_rows": 1200,
+  "cross_validation": {
+    "BernoulliNB": {
+      "accuracy": 0.9025000000000001,
+      "f1_macro": 0.9024621828658091,
+      "log_loss": 0.2897315910438418
+    },
+    "LogisticRegression": {
+      "accuracy": 0.9081250000000001,
+      "f1_macro": 0.9081061843295274,
+      "log_loss": 0.27186274205452043
+    },
+    "RandomForest": {
+      "accuracy": 0.89,
+      "f1_macro": 0.8899188571031138,
+      "log_loss": 0.5269709935867392
+    }
+  },
+  "test": {
+    "accuracy": 0.905,
+    "f1_macro": 0.9048722604671949,
+    "top3_accuracy": 0.9975,
+    "log_loss": 0.2856719747184159
+  }
+}
